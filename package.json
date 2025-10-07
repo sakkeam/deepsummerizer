@@ -8,6 +8,7 @@
         "build:frontend": "bun --cwd=packages/frontend run build"
     },
     "devDependencies": {
-        "@biomejs/biome": "2.2.5"
+        "@biomejs/biome": "2.2.5",
+        "wrangler": "^4.42.0"
     }
 }
