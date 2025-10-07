@@ -3,12 +3,15 @@
     "version": "1.0.0",
     "workspaces": ["packages/*"],
     "scripts": {
-        "dev": "bun run dev:frontend",
+        "dev": "concurrently 'bun run dev:frontend' 'bun run dev:backend'",
         "dev:frontend": "bun --cwd=packages/frontend run dev",
-        "build:frontend": "bun --cwd=packages/frontend run build"
+        "build:frontend": "bun --cwd=packages/frontend run build",
+        "dev:backend": "bun --cwd=packages/backend run dev",
+        "build:backend": "bun --cwd=packages/backend run build"
     },
     "devDependencies": {
         "@biomejs/biome": "2.2.5",
+        "concurrently": "^9.2.1",
         "wrangler": "^4.42.0"
     }
 }
